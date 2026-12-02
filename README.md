@@ -1,38 +1,41 @@
-# Abdul Rehman Portfolio
+# Abdul Rehman — Software Engineering Portfolio
 
-A clean, responsive React portfolio for Abdul Rehman, a full stack software engineer focused on backend engineering, REST API development, scalable systems, and practical full stack product delivery.
+A responsive, recruiter-focused portfolio showcasing my work in backend engineering, full-stack product development, Python, Ruby on Rails, and AI-powered applications.
 
-## Tech Stack
+**Live portfolio:** https://ar-rehman-work.github.io
 
-* React 19
-* TypeScript
-* Vite
-* SCSS / Sass
-* ESLint
+## Built With
+
+- React 19 and TypeScript
+- Vite
+- SCSS / Sass
+- ESLint
 
 ## Portfolio Sections
 
-* Hero introduction with recruiter friendly positioning
-* About section
-* Skills grouped by backend, frontend, and infrastructure
-* Featured URL Shortener project
-* Experience highlights
-* Resume/CV request call to action
-* Contact links
-* Footer
+- Professional introduction and engineering focus
+- About and technical skills
+- Featured production project
+- Professional experience highlights
+- Resume, education, and certifications
+- Contact and professional links
 
-## Featured Project
+## Featured Project: URL Shortener
 
-The portfolio highlights a URL Shortener project with:
+A deployed full-stack URL shortening platform built with **Ruby on Rails, React, PostgreSQL, Redis, and Sidekiq**.
 
-* Authentication
-* Custom aliases
-* Expiration support
-* Search and filtering
-* Pagination
-* Base62 short code generation
-* Clean REST API design
-* Redis caching roadmap
+Highlights include:
+
+- Authentication and user-scoped link management
+- Base62 short-code generation and URL redirects
+- Click tracking and analytics
+- Redis caching and rate limiting
+- Sidekiq background processing
+- Docker Compose production stack with Rails, PostgreSQL, Redis, Sidekiq, and Nginx
+- HTTPS, automated database backups, and a disaster-recovery standby environment
+
+- **Live application:** https://url-shortner-anh.pages.dev/
+- **Source code:** https://github.com/ar-rehman-work/url_shortner
 
 ## Run Locally
 
@@ -41,37 +44,21 @@ npm install
 npm run dev
 ```
 
-## Build for Production
+## Build and Preview
 
 ```bash
 npm run build
-```
-
-## Preview Production Build
-
-```bash
 npm run preview
 ```
 
 ## Deployment
 
-This is a static Vite app that deploys automatically to GitHub Pages with GitHub Actions. The production build outputs to the `dist` folder.
+The portfolio is a static Vite application deployed to GitHub Pages through GitHub Actions. The production build is generated in `dist`.
 
-### GitHub Pages
+For GitHub Pages, configure **Settings → Pages → Build and deployment → Source → GitHub Actions**. The workflow should install dependencies, run lint and the production build, then deploy the `dist` artifact.
 
-1. Push changes to the `main` branch.
-2. Open the GitHub repository: `ar-rehman-work/ar-rehman-work.github.io`.
-3. Go to **Settings -> Pages**.
-4. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-5. Open the **Actions** tab and check the deployment workflow result.
-6. The site should be available at `https://ar-rehman-work.github.io`.
+## Contact
 
-The workflow installs dependencies with `npm ci`, runs lint, builds with `npm run build`, uploads only the `dist` folder as a Pages artifact, and deploys using the official GitHub Pages actions. The deployed site should load bundled files from `/assets/...`, not raw source files like `/src/main.tsx`.
-
-If the browser tries to load `/src/main.tsx`, GitHub Pages is serving the repository root instead of the Actions artifact. Re-check **Settings -> Pages -> Build and deployment -> Source -> GitHub Actions**, then run the deployment workflow again from the **Actions** tab or push a new commit to `main`.
-
-### Vercel / Netlify
-
-1. Connect the GitHub repository.
-2. Use `npm run build` as the build command.
-3. Use `dist` as the publish directory.
+- **LinkedIn:** https://www.linkedin.com/in/ar-rehman-work/
+- **GitHub:** https://github.com/ar-rehman-work
+- **Email:** ar.rehman.work@gmail.com
