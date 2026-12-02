@@ -18,20 +18,23 @@ export type Project = {
 export const featuredProject: Project = {
   title: 'URL Shortener Platform',
   stack: 'Ruby on Rails / React / PostgreSQL / Redis / Sidekiq',
-  description:
-    'A deployed full-stack URL shortening platform with authenticated link management, fast redirects, click tracking, and analytics. The application uses a versioned Rails API with a React frontend, backed by PostgreSQL, Redis, and background job processing.',
+  description: 'A production-deployed URL shortening platform with authenticated link management, fast redirects, click tracking, and analytics. Built using a versioned Ruby on Rails API and React frontend, with PostgreSQL, Redis, and Sidekiq for data storage, caching, and background processing.',
   highlights: [
-    'Implemented authentication and user-scoped URL management through Rails API endpoints.',
-    'Generated compact short codes with Base62 encoding and resolved redirects using PostgreSQL-backed lookups.',
-    'Tracked link clicks and surfaced usage analytics through the application dashboard.',
-    'Integrated Redis for caching and rate limiting, with Sidekiq for asynchronous background processing.',
-    'Containerized the production stack with Docker Compose, including Rails, PostgreSQL, Redis, Sidekiq, and Nginx.',
-    'Configured production HTTPS, automated database backups, and a disaster-recovery standby environment.',
+    'Implemented authentication and user-scoped URL management through versioned Rails API endpoints.',
+    'Developed compact Base62 short-code generation and PostgreSQL-backed URL resolution.',
+    'Built click tracking and analytics features to monitor link activity.',
+    'Integrated Redis for caching and rate limiting, with Sidekiq for asynchronous background jobs.',
+    'Containerized the application using Docker Compose with Rails, PostgreSQL, Redis, Sidekiq, and Nginx.',
+    'Configured production HTTPS, automated database backups, and a PostgreSQL standby environment for disaster-recovery testing.',
   ],
   preview: {
-    shortUrl: 'short.ly/aB92x',
-    description: 'A shortened link with click tracking and analytics',
-    metrics: ['Base62', 'Click analytics', 'Background jobs'],
+    shortUrl: 'URL Shortener',
+    description: 'Create, manage, and track shortened URLs.',
+    metrics: [
+      'Base62 encoding',
+      'Click analytics',
+      'Background processing',
+    ],
   },
   links: [
     {

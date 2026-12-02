@@ -1,10 +1,9 @@
 
 export const profile = {
   name: 'Abdul Rehman',
-  role: 'Senior Software Engineer | Full-Stack Developer',
-  headline: 'Building scalable SaaS platforms, backend systems, APIs, and AI-powered applications.',
-  summary:
-    'Senior Software Engineer with 5+ years of experience building scalable SaaS applications, backend systems, and APIs using Ruby on Rails, Python, and modern full-stack technologies. Skilled in system architecture, database optimization, and performance tuning, with hands-on experience integrating AI/LLM capabilities, including RAG, embeddings, and vector search.',
+  role: 'Senior Software Engineer | Backend, Full-Stack & AI',
+  headline: 'Engineering scalable SaaS platforms, high-performance APIs, and AI-powered applications.',
+  summary: 'Senior Software Engineer with 5+ years of experience building SaaS platforms, backend systems, REST and GraphQL APIs, and full-stack applications. Experienced in Python, Django, FastAPI, Ruby on Rails, React, and modern JavaScript technologies. Skilled in backend architecture, database optimization, performance engineering, and integrating AI/LLM capabilities, including RAG, embeddings, and vector search.',
   email: 'ar.rehman.work@gmail.com',
   phone: '+92 309-1149236',
   location: 'Lahore, Pakistan',
@@ -24,16 +23,16 @@ export const navLinks = [
 ]
 
 export const heroFocusItems = [
-  'Scalable SaaS and backend systems',
-  'REST and GraphQL APIs',
-  'Full-stack web development',
-  'AI and LLM integrations',
+  'Backend Engineering & SaaS Architecture',
+  'Python, Django, FastAPI & Ruby on Rails',
+  'REST APIs, GraphQL & Database Optimization',
+  'AI, LLM Integrations & RAG',
 ]
 
 export const aboutContent = {
-  title: 'Building scalable SaaS products, backend systems, and AI-powered applications.',
+  title: 'I build reliable software products, scalable backend systems, and practical AI-powered solutions.',
   paragraphs: [
-    'I have worked on SaaS platforms, booking and business management systems, web crawling platforms, and learning management systems, focusing on reliable backend services, API design, database optimization, and measurable performance improvements.',
-    'My full-stack experience spans backend development with Ruby on Rails and Python frameworks, alongside frontend development with React and Next.js. I also integrate AI and LLM capabilities into applications, including RAG workflows, embeddings, vector search, and structured AI responses. I value clean architecture, maintainable code, and effective collaboration with distributed teams.',
+    'With 5+ years of software engineering experience, I have contributed to SaaS platforms, booking and business management systems, web crawling products, and learning management systems. My work focuses on backend engineering, API development, database optimization, and building maintainable software.',
+    'My technical experience spans Python, Django, FastAPI, Ruby on Rails, React, and Next.js. I also work with AI and LLM integrations, including retrieval-augmented generation (RAG), embeddings, vector search, and structured AI responses. I value thoughtful architecture, measurable improvements, clean code, and effective collaboration.',
   ],
 }

@@ -71,9 +71,7 @@ export const skills: SkillGroup[] = [
     group: 'Cloud & DevOps',
     accent: '#60a5fa',
     items: [
-      { name: 'AWS', accent: '#f59e0b' },
-      { name: 'Microsoft Azure', accent: '#3b82f6' },
-      { name: 'Google Cloud', accent: '#4285f4' },
+      { name: 'Oracle Cloud Infrastructure (OCI)', accent: '#c74634' },
       { name: 'Docker', accent: '#38bdf8' },
       { name: 'CI/CD', accent: '#c084fc' },
       { name: 'Linux & Bash', accent: '#a3a3a3' },
